@@ -1,0 +1,185 @@
+{
+  "longitude": 74.3869064,
+  "input_id": "e863cb6e-e3be-48bb-be5d-319847709dd6",
+  "link": "https://www.google.com/maps/place/Farrukh+Law+Firm/data=!4m7!3m6!1s0x39191b007c004311:0x96040d8d4511da36!8m2!3d31.5888059!4d74.3869064!16s%2Fg%2F11l_1l8cbl!19sChIJEUMAfAAbGTkRNtoRRY0NBJY?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "10809779905996380726",
+  "title": "Farrukh Law Firm",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Khaliq Street, Sultan Mehmood Rd, Shalamar Town, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 323 4970828",
+  "plus_code": "H9QP+GQ Lahore, Pakistan",
+  "review_count": 5,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+  },
+  "latitude": 31.588805899999997,
+  "longtitude": 74.3869064,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRs5y7xlYvUVrRlVTlcQSCpfeHIA1cmLIFkMbNr3PeLh5XURVbtB7_Y0MI-4-ebud4-g5smWSNkuXeSPG43COi8_2gACxL5EcYsn_ddGJhrvkgBl-ovw9sSHyvRDQ5aLZZPtFEdprTn3ja=w408-h544-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191b007c004311:0x96040d8d4511da36",
+  "street_view_url": "",
+  "place_id": "ChIJEUMAfAAbGTkRNtoRRY0NBJY",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "111838867684617120073",
+    "name": "Farrukh Law Firm (Owner)",
+    "link": "https://www.google.com/maps/contrib/111838867684617120073"
+  },
+  "complete_address": {
+    "borough": "Shalamar Town",
+    "street": "Khaliq Street, Sultan Mehmood Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Babar Rajput",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUWWBPregw1k7r70Ymn6AT0tCaJ_5uoVbenVT0WJUvG2-nv7sxk=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good man",
+      "Images": null,
+      "When": "5 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201UFVFWlVkMGxKY0ZwSmFFSkZNMjFSYUdsdWEzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/118058119372408789542/reviews?hl=en-US",
+      "posted_at_unix_micros": 1781458235722590,
+      "updated_at_unix_micros": 1781458235722590,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good man",
+      "text_translated": "",
+      "published_at": "2026-06-14T17:30:35.72259Z"
+    },
+    {
+      "Name": "Waseem Shoukat",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLOFCrC7kRgCQcGn61kx64ne0qFOQyYUvK0m4X6j-fPZDnORw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "❤️",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnTURBb2ItUGRBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110812445021777573315/reviews?hl=en-US",
+      "posted_at_unix_micros": 1739118595390794,
+      "updated_at_unix_micros": 1739118595390794,
+      "language": "en-GB",
+      "translated_lang": "",
+      "text_original": "❤️",
+      "text_translated": "",
+      "published_at": "2025-02-09T16:29:55.390794Z"
+    },
+    {
+      "Name": "mian ajmal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKDYHbdC_wqgrlyfF8fYQK-D1GnGEVJhjBr5_BrriJUH1nxuQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25VMU9IbEJXbXhKVFhFemEyWkhXbXhUYUZFeGEyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107302855430237540939/reviews?hl=en-US",
+      "posted_at_unix_micros": 1789028397863481,
+      "updated_at_unix_micros": 1789028397863481,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-09-10T08:19:57.863481Z"
+    },
+    {
+      "Name": "Haseeb Shahzad",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKYB2sLRfHj8fOsUMF_WV6lMPNEBznl4nSynTsbwVWki-dZfA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnTURBcUlmaC1BRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103211193773043917663/reviews?hl=en-US",
+      "posted_at_unix_micros": 1738861387740451,
+      "updated_at_unix_micros": 1738861387740451,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2025-02-06T17:03:07.740451Z"
+    },
+    {
+      "Name": "Muhammad Afzal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI-0E8SksDwCX-OkAl9MsIPgCkVsyVwxxf2V_9HS9kknGGQfQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnTURBcUl2LWhBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100982056056608235576/reviews?hl=en-US",
+      "posted_at_unix_micros": 1738860981789086,
+      "updated_at_unix_micros": 1738860981789086,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2025-02-06T16:56:21.789086Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
